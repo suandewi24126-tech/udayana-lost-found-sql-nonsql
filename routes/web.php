@@ -11,9 +11,6 @@ use App\Http\Controllers\CategoryController;
 use App\Http\Controllers\UserController;
 use App\Http\Controllers\ClaimController;
 
-// Atau jika nama file controllernya adalah MyClaimController:
-// use App\Http\Controllers\MyClaimController;
-
 Route::get('/', [LandingController::class, 'index'])->name('home');
 
 Route::get('/barang-hilang', [LostItemController::class, 'index'])
@@ -42,10 +39,7 @@ Route::middleware(['auth'])->group(function () {
 Route::get('/barang-ditemukan/{foundItem}', [FoundItemController::class, 'show'])
     ->name('found-items.show');
 
-    
-
 Route::middleware(['auth'])->group(function () {
-
     Route::get('/dashboard', [DashboardController::class, 'index'])
         ->name('dashboard');
 
@@ -59,14 +53,14 @@ Route::middleware(['auth'])->group(function () {
         ->name('profile.destroy');
 
     Route::get('/klaim-saya', [MyClaim::class, 'index'])
-     ->name('claims.index');
-    
+        ->name('claims.index');
+
     Route::get('/klaim-saya/laporan', [MyClaim::class, 'laporan'])
         ->name('claims.laporan');
 
     Route::get('/klaim-saya/ditemukan', [MyClaim::class, 'ditemukan'])
         ->name('claims.ditemukan');
-        
+
     Route::get('/klaim-saya/status', [MyClaim::class, 'status'])
         ->name('claims.status');
 
@@ -81,17 +75,9 @@ Route::middleware(['auth'])->group(function () {
     // Tandai barang ditemukan sebagai selesai/dikembalikan (oleh pelapor)
     Route::patch('/klaim-saya/ditemukan/{foundItem}/selesai', [ClaimController::class, 'markFoundItemReturned'])
         ->name('my.found-items.mark-returned');
-    
-    Route::get('/profile', [ProfileController::class, 'editCustom'])
-        ->name('profile.edit');
+});
 
-    Route::patch('/profile', [ProfileController::class, 'updateCustom'])
-        ->name('profile.update');
-        
-    Route::delete('/profile', [ProfileController::class, 'destroy'])
-        ->name('profile.destroy');
-
-
+Route::middleware(['auth', 'admin'])->group(function () {
     Route::get('/admin/dashboard', [DashboardController::class, 'admin'])
         ->name('dashboard.admin');
 
@@ -130,20 +116,19 @@ Route::middleware(['auth'])->group(function () {
 
     Route::get('/admin/kategori', [CategoryController::class, 'index'])
         ->name('admin.categories.index');
-    
+
     Route::get('/admin/kategori/{category}', [CategoryController::class, 'show'])
         ->name('admin.categories.show');
 
     Route::post('/admin/kategori', [CategoryController::class, 'store'])
         ->name('admin.categories.store');
 
-    Route::put( '/admin/kategori/{category}', [CategoryController::class, 'update'])
+    Route::put('/admin/kategori/{category}', [CategoryController::class, 'update'])
         ->name('admin.categories.update');
 
-    Route::delete(
-    '/admin/kategori/{category}', [CategoryController::class, 'destroy'])
+    Route::delete('/admin/kategori/{category}', [CategoryController::class, 'destroy'])
         ->name('admin.categories.destroy');
-    
+
     Route::get('/admin/users', [UserController::class, 'index'])
         ->name('admin.users.index');
 
@@ -167,7 +152,6 @@ Route::middleware(['auth'])->group(function () {
 
     Route::patch('/admin/claims/{claim}/reject', [ClaimController::class, 'reject'])
         ->name('admin.claims.reject');
-    // Tulis ini di baris paling bawah file routes/web.php Anda
 });
 
 require __DIR__.'/auth.php';

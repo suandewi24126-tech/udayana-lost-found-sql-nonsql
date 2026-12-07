@@ -4,7 +4,6 @@ namespace App\Http\Controllers;
 
 use App\Models\Claim;
 use App\Models\FoundItem;
-use App\Models\Category;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 
@@ -53,9 +52,8 @@ class ClaimController extends Controller
         ]);
 
         // Ubah status barang menjadi sedang diklaim
-
-        $updated = $foundItem->update([
-            'status' => 'diklaim',
+        $foundItem->update([
+            'status'     => 'diklaim',
             'diklaim_at' => now(),
         ]);
 
@@ -100,10 +98,24 @@ class ClaimController extends Controller
             'status' => 'ditolak',
         ]);
 
-        return back()->with('success', 'Klaim berhasil ditolak.');
+        $foundItem = $claim->foundItem;
+        if ($foundItem && $foundItem->status === 'diklaim') {
+            $masihAdaKlaimAktif = Claim::where('found_item_id', $foundItem->id)
+                ->where('id', '!=', $claim->id)
+                ->whereIn('status', ['menunggu', 'diterima'])
+                ->exists();
+
+            if (! $masihAdaKlaimAktif) {
+                $foundItem->update([
+                    'status'     => 'ditemukan',
+                    'diklaim_at' => null,
+                ]);
+            }
+        }
+
+        return back()->with('success', 'Klaim berhasil ditolak dan status barang dikembalikan ke ditemukan.');
     }
 
-  
     public function markFoundItemReturned(FoundItem $foundItem)
     {
         if (Auth::id() !== $foundItem->user_id) {
@@ -112,15 +124,15 @@ class ClaimController extends Controller
 
         if ($foundItem->status === 'dikembalikan') {
             $foundItem->update([
-                'status'    => 'selesai',
-                'selesai_at'=> now(),
+                'status'     => 'selesai',
+                'selesai_at' => now(),
             ]);
-            
+
             if ($foundItem->lost_item_id) {
                 $lostItem = \App\Models\LostItem::find($foundItem->lost_item_id);
                 if ($lostItem && $lostItem->status !== 'selesai') {
                     $lostItem->update([
-                        'status' => 'selesai',
+                        'status'     => 'selesai',
                         'selesai_at' => now(),
                     ]);
                 }

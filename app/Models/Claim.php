@@ -20,6 +20,8 @@ class Claim extends Model
     /** @use HasFactory<\Database\Factories\ClaimFactory> */
     use HasFactory;
 
+    protected $connection = 'mysql';
+
     public function user(): BelongsTo
     {
         return $this->belongsTo(User::class);
