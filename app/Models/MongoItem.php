@@ -22,17 +22,24 @@ abstract class MongoItem extends Model
 
     protected function casts(): array
     {
-        return [];
+        return [
+            'atribut'        => 'array',
+            'lokasi'         => 'array',
+            'riwayat_status' => 'array',
+        ];
+    }
+
+    protected function isJsonCastable($key)
+    {
+        // Keep the array casts for reading legacy JSON strings, but write native BSON.
+        return ! in_array($key, ['atribut', 'lokasi', 'riwayat_status'], true)
+            && parent::isJsonCastable($key);
     }
 
     protected static function booted(): void
     {
         // Entri pertama riwayat dibuat bersama dokumen.
         static::creating(function (MongoItem $item) {
-            if (isset($item->category_id) && $item->category_id !== '') {
-                $item->category_id = (int) $item->category_id;
-            }
-
             $item->riwayat_status = [[
                 'dari'  => null,
                 'ke'    => $item->status,
@@ -43,19 +50,11 @@ abstract class MongoItem extends Model
 
         // Setiap perubahan status ditambahkan ke array riwayat di dokumen yang sama.
         static::updating(function (MongoItem $item) {
-            if (isset($item->category_id) && $item->category_id !== '') {
-                $item->category_id = (int) $item->category_id;
-            }
-
             if (! $item->isDirty('status')) {
                 return;
             }
 
-            $rawRiwayat = $item->riwayat_status;
-            $riwayat    = is_string($rawRiwayat)
-                ? (json_decode($rawRiwayat, true) ?? [])
-                : ($rawRiwayat ?? []);
-
+            $riwayat   = $item->riwayat_status ?? [];
             $riwayat[] = [
                 'dari'  => $item->getOriginal('status'),
                 'ke'    => $item->status,
