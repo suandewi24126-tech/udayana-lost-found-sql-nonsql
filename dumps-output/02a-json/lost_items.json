@@ -10,9 +10,7 @@
 	},
 	"location": "Gedung Pasca Sarjana",
 	"description": "Dompet kulit warna coklat berisi KTP, kartu mahasiswa, dan uang tunai sekitar Rp 150.000. Terakhir terlihat di kantin kampus.",
-	"atribut": {
-		"warna": "aqua"
-	},
+	"atribut": "{\"warna\":\"aqua\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -28,14 +26,7 @@
 	"ditemukan_at": null,
 	"selesai_at": null,
 	"user_id": 4,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "hilang",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"hilang\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.75Z"
 	},
@@ -55,9 +46,7 @@
 	},
 	"location": "Kantin Fakultas Teknik",
 	"description": "Tas selempang hitam berisi charger laptop, notes, dan pulpen. Hilang di halte bus dalam kampus.",
-	"atribut": {
-		"warna": "maroon"
-	},
+	"atribut": "{\"warna\":\"maroon\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -73,14 +62,7 @@
 	"ditemukan_at": null,
 	"selesai_at": null,
 	"user_id": 16,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "hilang",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"hilang\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.762Z"
 	},
@@ -100,10 +82,7 @@
 	},
 	"location": "Kantin Fakultas Teknik",
 	"description": "Earphone kabel Sennheiser warna putih. Hilang di ruang baca perpustakaan lantai 3.",
-	"atribut": {
-		"merek": "Samsung",
-		"warna": "white"
-	},
+	"atribut": "{\"merek\":\"Samsung\",\"warna\":\"white\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -119,14 +98,7 @@
 	"ditemukan_at": null,
 	"selesai_at": null,
 	"user_id": 9,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "hilang",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"hilang\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.763Z"
 	},
@@ -146,10 +118,7 @@
 	},
 	"location": "Gedung Rektorat Lt. 3",
 	"description": "Ijazah SMA Negeri 1 Denpasar tahun 2023 atas nama Kadek Mahendra. Hilang saat mengurus berkas di gedung administrasi.",
-	"atribut": {
-		"nomor_dokumen": "202133846379",
-		"instansi": "Universitas Udayana"
-	},
+	"atribut": "{\"nomor_dokumen\":\"202133846379\",\"instansi\":\"Universitas Udayana\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -165,14 +134,7 @@
 	"ditemukan_at": null,
 	"selesai_at": null,
 	"user_id": 7,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "hilang",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"hilang\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.764Z"
 	},
@@ -192,9 +154,7 @@
 	},
 	"location": "Loket Parkir Fakultas Kedokteran",
 	"description": "Kacamata minus -2.5 dengan frame kotak warna tortoiseshell. Hilang di lapangan olahraga saat berolahraga.",
-	"atribut": {
-		"warna": "lime"
-	},
+	"atribut": "{\"warna\":\"lime\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -210,14 +170,7 @@
 	"ditemukan_at": null,
 	"selesai_at": null,
 	"user_id": 14,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "hilang",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"hilang\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.764Z"
 	},
@@ -237,9 +190,7 @@
 	},
 	"location": "Gedung Rektorat Lt. 3",
 	"description": "Tas selempang hitam berisi charger laptop, notes, dan pulpen. Hilang di halte bus dalam kampus.",
-	"atribut": {
-		"warna": "teal"
-	},
+	"atribut": "{\"warna\":\"teal\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -257,14 +208,7 @@
 	"ditemukan_at": null,
 	"selesai_at": null,
 	"user_id": 11,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "dicari",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"dicari\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.777Z"
 	},
@@ -284,10 +228,7 @@
 	},
 	"location": "Masjid Kampus Jimbaran",
 	"description": "Laptop Lenovo ThinkPad warna hitam berisi data tugas akhir yang sangat penting. Hilang di perpustakaan pusat.",
-	"atribut": {
-		"merek": "Xiaomi",
-		"warna": "teal"
-	},
+	"atribut": "{\"merek\":\"Xiaomi\",\"warna\":\"teal\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -305,14 +246,7 @@
 	"ditemukan_at": null,
 	"selesai_at": null,
 	"user_id": 12,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "dicari",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"dicari\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.777Z"
 	},
@@ -332,9 +266,7 @@
 	},
 	"location": "Kantin Fakultas Teknik",
 	"description": "Tas selempang hitam berisi charger laptop, notes, dan pulpen. Hilang di halte bus dalam kampus.",
-	"atribut": {
-		"warna": "navy"
-	},
+	"atribut": "{\"warna\":\"navy\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -352,14 +284,7 @@
 	"ditemukan_at": null,
 	"selesai_at": null,
 	"user_id": 4,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "dicari",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"dicari\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.778Z"
 	},
@@ -379,9 +304,7 @@
 	},
 	"location": "Lapangan Basket Kampus",
 	"description": "Kunci motor Yamaha NMAX warna hitam dengan gantungan kunci berbentuk roda gigi. Hilang di area parkiran Gedung Rektorat.",
-	"atribut": {
-		"jenis": "mobil"
-	},
+	"atribut": "{\"jenis\":\"mobil\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -399,14 +322,7 @@
 	"ditemukan_at": null,
 	"selesai_at": null,
 	"user_id": 10,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "dicari",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"dicari\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.779Z"
 	},
@@ -426,9 +342,7 @@
 	},
 	"location": "Kantin Fakultas Teknik",
 	"description": "Tas selempang hitam berisi charger laptop, notes, dan pulpen. Hilang di halte bus dalam kampus.",
-	"atribut": {
-		"warna": "lime"
-	},
+	"atribut": "{\"warna\":\"lime\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -446,14 +360,7 @@
 	"ditemukan_at": null,
 	"selesai_at": null,
 	"user_id": 7,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "dicari",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"dicari\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.78Z"
 	},
@@ -473,10 +380,7 @@
 	},
 	"location": "Koperasi Mahasiswa",
 	"description": "Samsung Galaxy A54 warna hijau muda dengan case transparan. Hilang di perpustakaan saat saya meninggalkan meja sebentar.",
-	"atribut": {
-		"merek": "Xiaomi",
-		"warna": "black"
-	},
+	"atribut": "{\"merek\":\"Xiaomi\",\"warna\":\"black\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -494,14 +398,7 @@
 	"ditemukan_at": null,
 	"selesai_at": null,
 	"user_id": 10,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "dicari",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"dicari\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.781Z"
 	},
@@ -521,10 +418,7 @@
 	},
 	"location": "Lab Komputer Fakultas MIPA",
 	"description": "Earphone kabel Sennheiser warna putih. Hilang di ruang baca perpustakaan lantai 3.",
-	"atribut": {
-		"merek": "Sony",
-		"warna": "olive"
-	},
+	"atribut": "{\"merek\":\"Sony\",\"warna\":\"olive\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -542,14 +436,7 @@
 	"ditemukan_at": null,
 	"selesai_at": null,
 	"user_id": 5,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "dicari",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"dicari\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.782Z"
 	},
@@ -569,10 +456,7 @@
 	},
 	"location": "Perpustakaan Pusat Lt. 2",
 	"description": "Earphone kabel Sennheiser warna putih. Hilang di ruang baca perpustakaan lantai 3.",
-	"atribut": {
-		"merek": "Xiaomi",
-		"warna": "silver"
-	},
+	"atribut": "{\"merek\":\"Xiaomi\",\"warna\":\"silver\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -590,14 +474,7 @@
 	"ditemukan_at": null,
 	"selesai_at": null,
 	"user_id": 3,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "dicari",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"dicari\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.782Z"
 	},
@@ -617,10 +494,7 @@
 	},
 	"location": "Taman Depan Widya Sabha",
 	"description": "Mouse wireless Logitech M235 warna hitam-abu. Hilang di lab komputer Fakultas Ekonomi.",
-	"atribut": {
-		"merek": "Xiaomi",
-		"warna": "green"
-	},
+	"atribut": "{\"merek\":\"Xiaomi\",\"warna\":\"green\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -638,14 +512,7 @@
 	"ditemukan_at": null,
 	"selesai_at": null,
 	"user_id": 5,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "dicari",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"dicari\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.783Z"
 	},
@@ -665,10 +532,7 @@
 	},
 	"location": "Taman Depan Widya Sabha",
 	"description": "Earphone kabel Sennheiser warna putih. Hilang di ruang baca perpustakaan lantai 3.",
-	"atribut": {
-		"merek": "Logitech",
-		"warna": "gray"
-	},
+	"atribut": "{\"merek\":\"Logitech\",\"warna\":\"gray\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -686,14 +550,7 @@
 	"ditemukan_at": null,
 	"selesai_at": null,
 	"user_id": 10,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "dicari",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"dicari\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.784Z"
 	},
@@ -713,9 +570,7 @@
 	},
 	"location": "Koperasi Mahasiswa",
 	"description": "Kunci kamar kost bermerk Kino warna kuning. Hilang setelah kuliah sore di Gedung Agrokompleks.",
-	"atribut": {
-		"jenis": "mobil"
-	},
+	"atribut": "{\"jenis\":\"mobil\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -735,14 +590,7 @@
 	},
 	"selesai_at": null,
 	"user_id": 16,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.792Z"
 	},
@@ -762,10 +610,7 @@
 	},
 	"location": "Taman Depan Widya Sabha",
 	"description": "Earphone kabel Sennheiser warna putih. Hilang di ruang baca perpustakaan lantai 3.",
-	"atribut": {
-		"merek": "Samsung",
-		"warna": "white"
-	},
+	"atribut": "{\"merek\":\"Samsung\",\"warna\":\"white\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -785,14 +630,7 @@
 	},
 	"selesai_at": null,
 	"user_id": 7,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.793Z"
 	},
@@ -812,10 +650,7 @@
 	},
 	"location": "Masjid Kampus Jimbaran",
 	"description": "Kartu Tanda Mahasiswa dan SIM A bersama di dalam dompet kecil. Hilang di kantin Fakultas Hukum.",
-	"atribut": {
-		"nomor_dokumen": "202189347900",
-		"instansi": "Universitas Udayana"
-	},
+	"atribut": "{\"nomor_dokumen\":\"202189347900\",\"instansi\":\"Universitas Udayana\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -835,14 +670,7 @@
 	},
 	"selesai_at": null,
 	"user_id": 4,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.793Z"
 	},
@@ -862,9 +690,7 @@
 	},
 	"location": "Area Foodcourt Kampus",
 	"description": "Tas selempang hitam berisi charger laptop, notes, dan pulpen. Hilang di halte bus dalam kampus.",
-	"atribut": {
-		"warna": "black"
-	},
+	"atribut": "{\"warna\":\"black\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -884,14 +710,7 @@
 	},
 	"selesai_at": null,
 	"user_id": 6,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.794Z"
 	},
@@ -911,9 +730,7 @@
 	},
 	"location": "Masjid Kampus Jimbaran",
 	"description": "Tas selempang hitam berisi charger laptop, notes, dan pulpen. Hilang di halte bus dalam kampus.",
-	"atribut": {
-		"warna": "gray"
-	},
+	"atribut": "{\"warna\":\"gray\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -933,14 +750,7 @@
 	},
 	"selesai_at": null,
 	"user_id": 1,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.795Z"
 	},
@@ -960,9 +770,7 @@
 	},
 	"location": "Halte Bus Dalam Kampus",
 	"description": "Jam tangan Fossil tipe FS5660 warna silver. Hilang mungkin saat berwudhu di masjid kampus.",
-	"atribut": {
-		"warna": "lime"
-	},
+	"atribut": "{\"warna\":\"lime\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -982,14 +790,7 @@
 	},
 	"selesai_at": null,
 	"user_id": 3,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.795Z"
 	},
@@ -1009,10 +810,7 @@
 	},
 	"location": "Parkiran Rektorat",
 	"description": "Buku teks Statistika Dasar edisi ke-3, sudah ada coretan dan tanda penting di dalamnya. Hilang di kelas Gedung FISIP.",
-	"atribut": {
-		"nomor_dokumen": "202101145646",
-		"instansi": "Universitas Udayana"
-	},
+	"atribut": "{\"nomor_dokumen\":\"202101145646\",\"instansi\":\"Universitas Udayana\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -1034,14 +832,7 @@
 		"$date": "2026-11-10T10:59:54.797Z"
 	},
 	"user_id": 1,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "selesai",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"selesai\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.801Z"
 	},
@@ -1061,9 +852,7 @@
 	},
 	"location": "Gedung Rektorat Lt. 3",
 	"description": "Dompet kulit warna coklat berisi KTP, kartu mahasiswa, dan uang tunai sekitar Rp 150.000. Terakhir terlihat di kantin kampus.",
-	"atribut": {
-		"warna": "fuchsia"
-	},
+	"atribut": "{\"warna\":\"fuchsia\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -1085,14 +874,7 @@
 		"$date": "2026-10-28T14:59:54.798Z"
 	},
 	"user_id": 3,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "selesai",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"selesai\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.802Z"
 	},
@@ -1112,9 +894,7 @@
 	},
 	"location": "Gedung Rektorat Lt. 3",
 	"description": "Tas selempang hitam berisi charger laptop, notes, dan pulpen. Hilang di halte bus dalam kampus.",
-	"atribut": {
-		"warna": "green"
-	},
+	"atribut": "{\"warna\":\"green\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -1136,14 +916,7 @@
 		"$date": "2026-10-03T04:59:54.799Z"
 	},
 	"user_id": 12,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "selesai",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"selesai\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.802Z"
 	},
@@ -1163,10 +936,7 @@
 	},
 	"location": "Loket Parkir Fakultas Kedokteran",
 	"description": "Samsung Galaxy A54 warna hijau muda dengan case transparan. Hilang di perpustakaan saat saya meninggalkan meja sebentar.",
-	"atribut": {
-		"merek": "Samsung",
-		"warna": "purple"
-	},
+	"atribut": "{\"merek\":\"Samsung\",\"warna\":\"purple\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -1188,14 +958,7 @@
 		"$date": "2026-10-21T04:59:54.8Z"
 	},
 	"user_id": 7,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "selesai",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:54+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"selesai\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:54+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:54.803Z"
 	},
@@ -1208,7 +971,7 @@
 		"$oid": "6b12d552d84b7cc39f007ad3"
 	},
 	"item_name": "Buku Python",
-	"category_id": 5,
+	"category_id": "5",
 	"incident_date": {
 		"$date": "2026-12-04T00:00:00Z"
 	},
@@ -1218,55 +981,10 @@
 	"phone": "0982345678",
 	"photo_path": "lost-items/RZvYFMTN3ofEdybIK6ccswvWWBdylueSaPE77a1q.png",
 	"category": "Lainnya",
-	"atribut": {
-		"warna": "Putih"
-	},
+	"atribut": "{\"warna\":\"Putih\"}",
 	"user_id": 14,
 	"status": "selesai",
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "hilang",
-			"oleh": 14,
-			"waktu": "2026-12-04T14:59:30+00:00"
-		},
-		{
-			"dari": "hilang",
-			"ke": "dicari",
-			"oleh": 1,
-			"waktu": "2026-12-04T15:42:10+00:00"
-		},
-		{
-			"dari": "dicari",
-			"ke": "hilang",
-			"oleh": 1,
-			"waktu": "2026-12-04T15:42:18+00:00"
-		},
-		{
-			"dari": "hilang",
-			"ke": "dicari",
-			"oleh": 1,
-			"waktu": "2026-12-04T15:42:21+00:00"
-		},
-		{
-			"dari": "dicari",
-			"ke": "selesai",
-			"oleh": 1,
-			"waktu": "2026-12-04T15:51:05+00:00"
-		},
-		{
-			"dari": "selesai",
-			"ke": "ditemukan",
-			"oleh": 1,
-			"waktu": "2026-12-04T15:51:42+00:00"
-		},
-		{
-			"dari": "ditemukan",
-			"ke": "selesai",
-			"oleh": 14,
-			"waktu": "2026-12-05T02:34:46+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"hilang\",\"oleh\":14,\"waktu\":\"2026-12-04T14:59:30+00:00\"},{\"dari\":\"hilang\",\"ke\":\"dicari\",\"oleh\":1,\"waktu\":\"2026-12-04T15:42:10+00:00\"},{\"dari\":\"dicari\",\"ke\":\"hilang\",\"oleh\":1,\"waktu\":\"2026-12-04T15:42:18+00:00\"},{\"dari\":\"hilang\",\"ke\":\"dicari\",\"oleh\":1,\"waktu\":\"2026-12-04T15:42:21+00:00\"},{\"dari\":\"dicari\",\"ke\":\"selesai\",\"oleh\":1,\"waktu\":\"2026-12-04T15:51:05+00:00\"},{\"dari\":\"selesai\",\"ke\":\"ditemukan\",\"oleh\":1,\"waktu\":\"2026-12-04T15:51:42+00:00\"},{\"dari\":\"ditemukan\",\"ke\":\"selesai\",\"oleh\":14,\"waktu\":\"2026-12-05T02:34:46+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-05T02:34:46.266Z"
 	},
@@ -1282,7 +1000,7 @@
 		"$oid": "6b1373ad3563de58030fb1c2"
 	},
 	"item_name": "Jam tangan",
-	"category_id": 3,
+	"category_id": "3",
 	"incident_date": {
 		"$date": "2026-12-03T00:00:00Z"
 	},
@@ -1292,21 +1010,10 @@
 	"phone": "087345678098",
 	"photo_path": "lost-items/A0uww3s83Vkgd3NydHaZsg8mCSeU2iTox8KmM7z4.png",
 	"category": "Aksesori",
-	"atribut": {
-		"merek": "gucci",
-		"warna": "merah",
-		"bahan": "kulit buaya"
-	},
+	"atribut": "{\"merek\":\"gucci\",\"warna\":\"merah\",\"bahan\":\"kulit buaya\"}",
 	"user_id": 14,
 	"status": "hilang",
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "hilang",
-			"oleh": 14,
-			"waktu": "2026-12-05T02:15:09+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"hilang\",\"oleh\":14,\"waktu\":\"2026-12-05T02:15:09+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-05T02:15:09.403Z"
 	},
@@ -1319,7 +1026,7 @@
 		"$oid": "6b13a77ffd8763dd51027082"
 	},
 	"item_name": "Gantungan Kunci",
-	"category_id": 3,
+	"category_id": "3",
 	"incident_date": {
 		"$date": "2026-12-05T00:00:00Z"
 	},
@@ -1328,27 +1035,10 @@
 	"reporter_name": "Putri Ayu",
 	"phone": "0813456789",
 	"category": "Aksesori",
-	"atribut": {
-		"merek": "Pokemon",
-		"warna": "Pink",
-		"bahan": "Silikon"
-	},
+	"atribut": "{\"merek\":\"Pokemon\",\"warna\":\"Pink\",\"bahan\":\"Silikon\"}",
 	"user_id": 14,
 	"status": "selesai",
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "hilang",
-			"oleh": 14,
-			"waktu": "2026-12-05T05:56:15+00:00"
-		},
-		{
-			"dari": "hilang",
-			"ke": "selesai",
-			"oleh": 14,
-			"waktu": "2026-12-05T15:14:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"hilang\",\"oleh\":14,\"waktu\":\"2026-12-05T05:56:15+00:00\"},{\"dari\":\"hilang\",\"ke\":\"selesai\",\"oleh\":14,\"waktu\":\"2026-12-05T15:14:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-05T15:14:55.614Z"
 	},
@@ -1364,7 +1054,7 @@
 		"$oid": "6b13bbd1227aeb6af008a372"
 	},
 	"item_name": "Buku Bahasa C",
-	"category_id": 2,
+	"category_id": "2",
 	"incident_date": {
 		"$date": "2026-12-03T00:00:00Z"
 	},
@@ -1374,10 +1064,34 @@
 	"phone": "082567898765",
 	"photo_path": "lost-items/yUPGmJyYgBn3NHsB92BxN5cbP6Lcpd1PAv3my3hF.png",
 	"category": "Dokumen",
+	"atribut": "{\"nama_pemilik\":\"Buku Bahasa C\",\"nomor_dokumen\":\"25086732515\",\"instansi\":\"fmipa\"}",
+	"user_id": 14,
+	"status": "hilang",
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"hilang\",\"oleh\":14,\"waktu\":\"2026-12-05T07:22:57+00:00\"},{\"dari\":\"hilang\",\"ke\":\"dicari\",\"oleh\":1,\"waktu\":\"2026-12-05T07:23:31+00:00\"},{\"dari\":\"dicari\",\"ke\":\"hilang\",\"oleh\":1,\"waktu\":\"2026-12-05T07:23:34+00:00\"}]",
+	"updated_at": {
+		"$date": "2026-12-05T07:23:34.397Z"
+	},
+	"created_at": {
+		"$date": "2026-12-05T07:22:57.699Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b1cb972c00f434ebf08e762"
+	},
+	"item_name": "Tas Kuliah Wanita",
+	"category_id": 5,
+	"incident_date": {
+		"$date": "2026-12-09T00:00:00Z"
+	},
+	"location": "Rektorat",
+	"description": "Tas selempang warna hitam untuk wanita",
+	"reporter_name": "ayugunggek",
+	"phone": "081456789876",
+	"photo_path": "lost-items/iucmkNEkNgCyohWjfQXIqXxwd5uCqCO7DWbV9dNe.png",
+	"category": "Lainnya",
 	"atribut": {
-		"nama_pemilik": "Buku Bahasa C",
-		"nomor_dokumen": "25086732515",
-		"instansi": "fmipa"
+		"warna": "Hitam"
 	},
 	"user_id": 14,
 	"status": "hilang",
@@ -1386,26 +1100,72 @@
 			"dari": null,
 			"ke": "hilang",
 			"oleh": 14,
-			"waktu": "2026-12-05T07:22:57+00:00"
-		},
-		{
-			"dari": "hilang",
-			"ke": "dicari",
-			"oleh": 1,
-			"waktu": "2026-12-05T07:23:31+00:00"
-		},
-		{
-			"dari": "dicari",
-			"ke": "hilang",
-			"oleh": 1,
-			"waktu": "2026-12-05T07:23:34+00:00"
+			"waktu": "2026-12-12T03:03:14+00:00"
 		}
 	],
 	"updated_at": {
-		"$date": "2026-12-05T07:23:34.397Z"
+		"$date": "2026-12-12T03:03:14.788Z"
 	},
 	"created_at": {
-		"$date": "2026-12-05T07:22:57.699Z"
+		"$date": "2026-12-12T03:03:14.788Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b1cbe7584d0d86a3b01c482"
+	},
+	"item_name": "Dompet Hitam",
+	"category": "Aksesori",
+	"incident_date": {
+		"$date": "2026-12-12T00:00:00Z"
+	},
+	"location": "Parkiran Rektorat",
+	"description": "Dompet hitam berisi kartu identitas.",
+	"reporter_name": "Made Wijaya",
+	"phone": "081234567890",
+	"status": "menunggu_verifikasi",
+	"riwayat_status": [
+		{
+			"dari": null,
+			"ke": "menunggu_verifikasi",
+			"oleh": null,
+			"waktu": "2026-12-12T03:24:37+00:00"
+		}
+	],
+	"updated_at": {
+		"$date": "2026-12-12T03:24:37.745Z"
+	},
+	"created_at": {
+		"$date": "2026-12-12T03:24:37.745Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b1cbe7584d0d86a3b01c483"
+	},
+	"item_name": "Dompet Hitam",
+	"category": "Aksesori",
+	"incident_date": {
+		"$date": "2026-12-12T00:00:00Z"
+	},
+	"location": "Parkiran Rektorat",
+	"description": "Dompet hitam berisi kartu identitas.",
+	"reporter_name": "Made Wijaya",
+	"phone": "081234567890",
+	"status": "menunggu_verifikasi",
+	"riwayat_status": [
+		{
+			"dari": null,
+			"ke": "menunggu_verifikasi",
+			"oleh": null,
+			"waktu": "2026-12-12T03:24:37+00:00"
+		}
+	],
+	"updated_at": {
+		"$date": "2026-12-12T03:24:37.759Z"
+	},
+	"created_at": {
+		"$date": "2026-12-12T03:24:37.759Z"
 	}
 }]
 

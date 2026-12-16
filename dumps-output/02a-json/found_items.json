@@ -10,10 +10,7 @@
 	},
 	"location": "Loket Parkir Fakultas Kedokteran",
 	"description": "Powerbank Xiaomi 10000mAh warna putih bersih tanpa goresan. Ditemukan di loker Gedung Agrobisnis.",
-	"atribut": {
-		"merek": "Samsung",
-		"warna": "maroon"
-	},
+	"atribut": "{\"merek\":\"Samsung\",\"warna\":\"maroon\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -29,14 +26,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 8,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.015Z"
 	},
@@ -56,10 +46,7 @@
 	},
 	"location": "Parkiran Rektorat",
 	"description": "Laptop ASUS Vivobook warna abu-abu dengan stiker warna-warni di bagian belakang. Ditemukan di perpustakaan lantai 2.",
-	"atribut": {
-		"merek": "Apple",
-		"warna": "fuchsia"
-	},
+	"atribut": "{\"merek\":\"Apple\",\"warna\":\"fuchsia\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -75,14 +62,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 14,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.02Z"
 	},
@@ -102,9 +82,7 @@
 	},
 	"location": "Lapangan Basket Kampus",
 	"description": "Kunci gembok sepeda warna kuning dengan rantai baja. Ditemukan di area parkir sepeda Fakultas Kedokteran.",
-	"atribut": {
-		"jenis": "motor"
-	},
+	"atribut": "{\"jenis\":\"motor\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -120,14 +98,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 12,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.021Z"
 	},
@@ -147,10 +118,7 @@
 	},
 	"location": "Lapangan Basket Kampus",
 	"description": "Powerbank Xiaomi 10000mAh warna putih bersih tanpa goresan. Ditemukan di loker Gedung Agrobisnis.",
-	"atribut": {
-		"merek": "Xiaomi",
-		"warna": "maroon"
-	},
+	"atribut": "{\"merek\":\"Xiaomi\",\"warna\":\"maroon\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -166,14 +134,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 16,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.022Z"
 	},
@@ -193,10 +154,7 @@
 	},
 	"location": "Lab Komputer Fakultas MIPA",
 	"description": "Powerbank Xiaomi 10000mAh warna putih bersih tanpa goresan. Ditemukan di loker Gedung Agrobisnis.",
-	"atribut": {
-		"merek": "Samsung",
-		"warna": "blue"
-	},
+	"atribut": "{\"merek\":\"Samsung\",\"warna\":\"blue\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -212,14 +170,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 14,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.023Z"
 	},
@@ -239,10 +190,7 @@
 	},
 	"location": "Gedung Pasca Sarjana",
 	"description": "Powerbank Xiaomi 10000mAh warna putih bersih tanpa goresan. Ditemukan di loker Gedung Agrobisnis.",
-	"atribut": {
-		"merek": "Apple",
-		"warna": "gray"
-	},
+	"atribut": "{\"merek\":\"Apple\",\"warna\":\"gray\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -258,14 +206,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 12,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.023Z"
 	},
@@ -285,9 +226,7 @@
 	},
 	"location": "Lab Komputer Fakultas MIPA",
 	"description": "Satu buah kunci motor Honda dengan gantungan kunci warna merah dan tali putih. Ditemukan di depan Gedung Agrokompleks.",
-	"atribut": {
-		"jenis": "motor"
-	},
+	"atribut": "{\"jenis\":\"motor\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -303,14 +242,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 4,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.025Z"
 	},
@@ -330,10 +262,7 @@
 	},
 	"location": "Gedung Agrobisnis Lt. 1",
 	"description": "Powerbank Xiaomi 10000mAh warna putih bersih tanpa goresan. Ditemukan di loker Gedung Agrobisnis.",
-	"atribut": {
-		"merek": "Lenovo",
-		"warna": "gray"
-	},
+	"atribut": "{\"merek\":\"Lenovo\",\"warna\":\"gray\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -349,14 +278,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 11,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.026Z"
 	},
@@ -376,10 +298,7 @@
 	},
 	"location": "Gedung Pasca Sarjana",
 	"description": "Kartu Mahasiswa Universitas Udayana atas nama Budi Santoso, Fakultas Teknik angkatan 2022. Ditemukan di kantin Fakultas Teknik.",
-	"atribut": {
-		"nomor_dokumen": "202127543223",
-		"instansi": "Universitas Udayana"
-	},
+	"atribut": "{\"nomor_dokumen\":\"202127543223\",\"instansi\":\"Universitas Udayana\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -395,14 +314,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 7,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.026Z"
 	},
@@ -422,9 +334,7 @@
 	},
 	"location": "Gedung Agrobisnis Lt. 1",
 	"description": "Kunci gembok sepeda warna kuning dengan rantai baja. Ditemukan di area parkir sepeda Fakultas Kedokteran.",
-	"atribut": {
-		"jenis": "kamar kost"
-	},
+	"atribut": "{\"jenis\":\"kamar kost\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -440,14 +350,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 5,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.028Z"
 	},
@@ -467,10 +370,7 @@
 	},
 	"location": "Halte Bus Dalam Kampus",
 	"description": "Kartu Mahasiswa Universitas Udayana atas nama Budi Santoso, Fakultas Teknik angkatan 2022. Ditemukan di kantin Fakultas Teknik.",
-	"atribut": {
-		"nomor_dokumen": "202197287217",
-		"instansi": "Universitas Udayana"
-	},
+	"atribut": "{\"nomor_dokumen\":\"202197287217\",\"instansi\":\"Universitas Udayana\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -486,14 +386,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 4,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.029Z"
 	},
@@ -513,9 +406,7 @@
 	},
 	"location": "Koperasi Mahasiswa",
 	"description": "Jam tangan Casio G-Shock warna hitam dengan tali karet hitam. Ditemukan di lapangan basket kampus.",
-	"atribut": {
-		"warna": "navy"
-	},
+	"atribut": "{\"warna\":\"navy\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -531,14 +422,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 1,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.03Z"
 	},
@@ -558,9 +442,7 @@
 	},
 	"location": "Area Foodcourt Kampus",
 	"description": "Dompet kulit berwarna hitam berisi kartu identitas dan sejumlah uang tunai. Ditemukan di dekat parkiran rektorat.",
-	"atribut": {
-		"warna": "silver"
-	},
+	"atribut": "{\"warna\":\"silver\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -576,14 +458,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 3,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.031Z"
 	},
@@ -603,10 +478,7 @@
 	},
 	"location": "Parkiran Rektorat",
 	"description": "SIM A dan KTP atas nama Ni Made Ayu. Ditemukan di kantin FISIP.",
-	"atribut": {
-		"nomor_dokumen": "202195423970",
-		"instansi": "Universitas Udayana"
-	},
+	"atribut": "{\"nomor_dokumen\":\"202195423970\",\"instansi\":\"Universitas Udayana\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -622,14 +494,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 8,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.032Z"
 	},
@@ -649,9 +514,7 @@
 	},
 	"location": "Gedung Pasca Sarjana",
 	"description": "Dompet tipis warna coklat berisi kartu ATM dan kartu mahasiswa. Ditemukan di foodcourt kampus.",
-	"atribut": {
-		"warna": "green"
-	},
+	"atribut": "{\"warna\":\"green\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -669,14 +532,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 3,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "diklaim",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"diklaim\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.04Z"
 	},
@@ -696,10 +552,7 @@
 	},
 	"location": "Perpustakaan Pusat Lt. 2",
 	"description": "Airpods Apple generasi 3 di dalam case putih. Ditemukan di bangku taman rektorat.",
-	"atribut": {
-		"merek": "Samsung",
-		"warna": "fuchsia"
-	},
+	"atribut": "{\"merek\":\"Samsung\",\"warna\":\"fuchsia\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -717,14 +570,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 4,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "diklaim",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"diklaim\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.041Z"
 	},
@@ -744,9 +590,7 @@
 	},
 	"location": "Parkiran Rektorat",
 	"description": "Satu buah kunci motor Honda dengan gantungan kunci warna merah dan tali putih. Ditemukan di depan Gedung Agrokompleks.",
-	"atribut": {
-		"jenis": "kamar kost"
-	},
+	"atribut": "{\"jenis\":\"kamar kost\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -764,14 +608,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 12,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "diklaim",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"diklaim\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.042Z"
 	},
@@ -791,9 +628,7 @@
 	},
 	"location": "Parkiran Rektorat",
 	"description": "Dompet tipis warna coklat berisi kartu ATM dan kartu mahasiswa. Ditemukan di foodcourt kampus.",
-	"atribut": {
-		"warna": "silver"
-	},
+	"atribut": "{\"warna\":\"silver\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -811,14 +646,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 14,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "diklaim",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"diklaim\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.043Z"
 	},
@@ -838,10 +666,7 @@
 	},
 	"location": "Masjid Kampus Jimbaran",
 	"description": "Earphone TWS warna putih di dalam casing pengisi daya berwarna transparan. Ditemukan di ruang tunggu Gedung Rektorat.",
-	"atribut": {
-		"merek": "Xiaomi",
-		"warna": "teal"
-	},
+	"atribut": "{\"merek\":\"Xiaomi\",\"warna\":\"teal\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -859,14 +684,7 @@
 	"dikembalikan_at": null,
 	"selesai_at": null,
 	"user_id": 8,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "diklaim",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"diklaim\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.044Z"
 	},
@@ -886,10 +704,7 @@
 	},
 	"location": "Kantin Fakultas Teknik",
 	"description": "Buku panduan penulisan skripsi Universitas Udayana edisi 2024. Ditemukan di ruang baca perpustakaan.",
-	"atribut": {
-		"nomor_dokumen": "202173776961",
-		"instansi": "Universitas Udayana"
-	},
+	"atribut": "{\"nomor_dokumen\":\"202173776961\",\"instansi\":\"Universitas Udayana\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -909,14 +724,7 @@
 	},
 	"selesai_at": null,
 	"user_id": 7,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "dikembalikan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"dikembalikan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.048Z"
 	},
@@ -936,9 +744,7 @@
 	},
 	"location": "Halte Bus Dalam Kampus",
 	"description": "Satu buah kunci motor Honda dengan gantungan kunci warna merah dan tali putih. Ditemukan di depan Gedung Agrokompleks.",
-	"atribut": {
-		"jenis": "kamar kost"
-	},
+	"atribut": "{\"jenis\":\"kamar kost\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -958,14 +764,7 @@
 	},
 	"selesai_at": null,
 	"user_id": 14,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "dikembalikan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"dikembalikan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.05Z"
 	},
@@ -985,9 +784,7 @@
 	},
 	"location": "Lab Komputer Fakultas MIPA",
 	"description": "Tas ransel merk Eiger warna hitam berisi buku catatan dan alat tulis. Ditemukan di halte bus dalam kampus.",
-	"atribut": {
-		"warna": "gray"
-	},
+	"atribut": "{\"warna\":\"gray\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -1007,14 +804,7 @@
 	},
 	"selesai_at": null,
 	"user_id": 9,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "dikembalikan",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"dikembalikan\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.051Z"
 	},
@@ -1034,10 +824,7 @@
 	},
 	"location": "Masjid Kampus Jimbaran",
 	"description": "Headphone Sony WH-1000XM4 warna hitam. Ditemukan di lab bahasa Gedung Sastra.",
-	"atribut": {
-		"merek": "Logitech",
-		"warna": "maroon"
-	},
+	"atribut": "{\"merek\":\"Logitech\",\"warna\":\"maroon\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -1059,14 +846,7 @@
 		"$date": "2026-10-11T12:59:55.053Z"
 	},
 	"user_id": 8,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "selesai",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"selesai\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.056Z"
 	},
@@ -1086,10 +866,7 @@
 	},
 	"location": "Masjid Kampus Jimbaran",
 	"description": "Buku catatan hardcover berwarna biru berisi catatan kuliah mata kuliah Kalkulus. Ditemukan di bangku taman depan Gedung Widya Sabha.",
-	"atribut": {
-		"nomor_dokumen": "202114472032",
-		"instansi": "Universitas Udayana"
-	},
+	"atribut": "{\"nomor_dokumen\":\"202114472032\",\"instansi\":\"Universitas Udayana\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -1111,14 +888,7 @@
 		"$date": "2026-09-26T12:59:55.054Z"
 	},
 	"user_id": 10,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "selesai",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"selesai\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.057Z"
 	},
@@ -1138,10 +908,7 @@
 	},
 	"location": "Masjid Kampus Jimbaran",
 	"description": "Laptop ASUS Vivobook warna abu-abu dengan stiker warna-warni di bagian belakang. Ditemukan di perpustakaan lantai 2.",
-	"atribut": {
-		"merek": "Sony",
-		"warna": "navy"
-	},
+	"atribut": "{\"merek\":\"Sony\",\"warna\":\"navy\"}",
 	"lokasi": {
 		"type": "Point",
 		"coordinates": [
@@ -1163,14 +930,7 @@
 		"$date": "2026-11-17T12:59:55.055Z"
 	},
 	"user_id": 8,
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "selesai",
-			"oleh": null,
-			"waktu": "2026-12-04T12:59:55+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"selesai\",\"oleh\":null,\"waktu\":\"2026-12-04T12:59:55+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T12:59:55.058Z"
 	},
@@ -1184,7 +944,7 @@
 	},
 	"lost_item_id": null,
 	"item_name": "KUNCI",
-	"category_id": 4,
+	"category_id": "4",
 	"incident_date": {
 		"$date": "2026-12-04T00:00:00Z"
 	},
@@ -1193,12 +953,9 @@
 	"reporter_name": "gunggek",
 	"phone": "081234567890",
 	"category": "Kunci",
-	"atribut": {
-		"jenis": "Vario Yamaha",
-		"merek": "Kunci"
-	},
+	"atribut": "{\"jenis\":\"Vario Yamaha\",\"merek\":\"Kunci\"}",
 	"user_id": 1,
-	"status": "diklaim",
+	"status": "dikembalikan",
 	"riwayat_status": [
 		{
 			"dari": null,
@@ -1211,16 +968,25 @@
 			"ke": "diklaim",
 			"oleh": 14,
 			"waktu": "2026-12-05T15:18:40+00:00"
+		},
+		{
+			"dari": "diklaim",
+			"ke": "dikembalikan",
+			"oleh": 1,
+			"waktu": "2026-12-12T12:24:16+00:00"
 		}
 	],
 	"updated_at": {
-		"$date": "2026-12-05T15:18:40.935Z"
+		"$date": "2026-12-12T12:24:16.983Z"
 	},
 	"created_at": {
 		"$date": "2026-12-04T14:57:29.601Z"
 	},
 	"diklaim_at": {
 		"$date": "2026-12-05T15:18:40.934Z"
+	},
+	"dikembalikan_at": {
+		"$date": "2026-12-12T12:24:16.981Z"
 	}
 },
 {
@@ -1242,14 +1008,7 @@
 	"lost_item_id": {
 		"$oid": "6b12d552d84b7cc39f007ad3"
 	},
-	"riwayat_status": [
-		{
-			"dari": null,
-			"ke": "ditemukan",
-			"oleh": 1,
-			"waktu": "2026-12-04T15:51:42+00:00"
-		}
-	],
+	"riwayat_status": "[{\"dari\":null,\"ke\":\"ditemukan\",\"oleh\":1,\"waktu\":\"2026-12-04T15:51:42+00:00\"}]",
 	"updated_at": {
 		"$date": "2026-12-04T15:51:42.95Z"
 	},

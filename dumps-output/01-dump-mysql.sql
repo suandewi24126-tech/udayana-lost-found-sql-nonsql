@@ -1,6 +1,6 @@
--- MySQL dump 10.13  Distrib 8.4.13, for Linux (aarch64)
+-- MySQL dump 10.13  Distrib 26.10.0, for macos14.6 (arm64)
 --
--- Host: localhost    Database: lost_found
+-- Host: 127.0.0.1    Database: lost_found
 -- ------------------------------------------------------
 -- Server version	8.4.13
 
@@ -23,8 +23,8 @@ DROP TABLE IF EXISTS `cache`;
 /*!40101 SET @saved_cs_client     = @@character_set_client */;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `cache` (
-  `key` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `value` mediumtext COLLATE utf8mb4_unicode_ci NOT NULL,
+  `key` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `value` mediumtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
   `expiration` bigint NOT NULL,
   PRIMARY KEY (`key`),
   KEY `cache_expiration_index` (`expiration`)
@@ -37,6 +37,7 @@ CREATE TABLE `cache` (
 
 LOCK TABLES `cache` WRITE;
 /*!40000 ALTER TABLE `cache` DISABLE KEYS */;
+INSERT INTO `cache` VALUES ('laravel-cache-admin@example.net|127.0.0.1','i:1;',1797077597),('laravel-cache-admin@example.net|127.0.0.1:timer','i:1797077597;',1797077597),('laravel-cache-ayupuspa@student.unud.ac.id|127.0.0.1','i:5;',1797400049),('laravel-cache-ayupuspa@student.unud.ac.id|127.0.0.1:timer','i:1797400049;',1797400049);
 /*!40000 ALTER TABLE `cache` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -48,8 +49,8 @@ DROP TABLE IF EXISTS `cache_locks`;
 /*!40101 SET @saved_cs_client     = @@character_set_client */;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `cache_locks` (
-  `key` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `owner` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `key` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `owner` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
   `expiration` bigint NOT NULL,
   PRIMARY KEY (`key`),
   KEY `cache_locks_expiration_index` (`expiration`)
@@ -74,11 +75,11 @@ DROP TABLE IF EXISTS `categories`;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `categories` (
   `id` bigint unsigned NOT NULL AUTO_INCREMENT,
-  `category` varchar(50) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `category` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
   `created_at` timestamp NULL DEFAULT NULL,
   `updated_at` timestamp NULL DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=12 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -101,11 +102,11 @@ DROP TABLE IF EXISTS `claims`;
 CREATE TABLE `claims` (
   `id` bigint unsigned NOT NULL AUTO_INCREMENT,
   `user_id` bigint unsigned NOT NULL,
-  `found_item_id` varchar(24) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `message` text COLLATE utf8mb4_unicode_ci NOT NULL,
-  `photo_path` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
-  `status` varchar(30) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'menunggu',
-  `admin_note` text COLLATE utf8mb4_unicode_ci,
+  `found_item_id` varchar(24) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `message` text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `photo_path` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `status` varchar(30) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'menunggu',
+  `admin_note` text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci,
   `created_at` timestamp NULL DEFAULT NULL,
   `updated_at` timestamp NULL DEFAULT NULL,
   PRIMARY KEY (`id`),
@@ -113,7 +114,7 @@ CREATE TABLE `claims` (
   KEY `claims_found_item_id_foreign` (`found_item_id`),
   KEY `claims_status_index` (`status`),
   CONSTRAINT `claims_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=13 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=10 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -122,7 +123,7 @@ CREATE TABLE `claims` (
 
 LOCK TABLES `claims` WRITE;
 /*!40000 ALTER TABLE `claims` DISABLE KEYS */;
-INSERT INTO `claims` VALUES (1,14,'6b12d4d9d84b7cc39f007ad2','Kunci saya sama seperti yang di temukan dan cocok','claims/Ba1aBpkhRhkoEHHmiwEcGow0rlKUvkwhu3f7Su5w.jpg','menunggu',NULL,'2026-12-05 15:18:40','2026-12-05 15:18:40'),(2,6,'6b12b94bd702fda30c094c25','Saya kehilangan barang ini dua hari yang lalu saat terburu-buru menuju kelas. Saya memiliki foto pendukung dan siap datang langsung ke lokasi untuk membuktikan kepemilikan barang ini.',NULL,'diterima',NULL,'2026-12-07 13:41:34','2026-12-07 13:41:34'),(3,9,'6b12b94bd702fda30c094c26','Halo, saya sangat yakin barang ini adalah milik saya. Saya kehilangan barang tersebut di sekitar area yang sama persis seperti yang disebutkan kemarin siang. Sebagai bukti tambahan, ada goresan kecil di bagian ujung barang tersebut.',NULL,'diterima',NULL,'2026-12-07 13:41:34','2026-12-07 13:41:34'),(4,12,'6b12b94bd702fda30c094c27','Selamat pagi/siang, barang yang ditemukan ini memiliki ciri-ciri yang cocok dengan milik saya. Di dalamnya terdapat tanda pengenal khusus yang bisa saya sebutkan detail spesifiknya saat verifikasi langsung.',NULL,'diterima',NULL,'2026-12-07 13:41:34','2026-12-07 13:41:34'),(5,14,'6b12b94bd702fda30c094c28','Ini benar-benar barang saya yang hilang. Terdapat tanda khusus berupa inisial nama saya di bagian bawahnya. Saya sangat berharap barang ini bisa dikembalikan.',NULL,'diterima',NULL,'2026-12-07 13:41:34','2026-12-07 13:41:34'),(6,19,'6b12b94bd702fda30c094c29','Selamat pagi/siang, barang yang ditemukan ini memiliki ciri-ciri yang cocok dengan milik saya. Di dalamnya terdapat tanda pengenal khusus yang bisa saya sebutkan detail spesifiknya saat verifikasi langsung.',NULL,'diterima',NULL,'2026-12-07 13:41:35','2026-12-07 13:41:35'),(7,14,'6b12b94bd702fda30c094c2a','Ini benar-benar barang saya yang hilang. Terdapat tanda khusus berupa inisial nama saya di bagian bawahnya. Saya sangat berharap barang ini bisa dikembalikan.',NULL,'diterima',NULL,'2026-12-07 13:41:35','2026-12-07 13:41:35'),(8,18,'6b12b94bd702fda30c094c20','Selamat pagi/siang, barang yang ditemukan ini memiliki ciri-ciri yang cocok dengan milik saya. Di dalamnya terdapat tanda pengenal khusus yang bisa saya sebutkan detail spesifiknya saat verifikasi langsung.',NULL,'menunggu',NULL,'2026-12-07 13:41:35','2026-12-07 13:41:35'),(9,7,'6b12b94bd702fda30c094c21','Halo, saya sangat yakin barang ini adalah milik saya. Saya kehilangan barang tersebut di sekitar area yang sama persis seperti yang disebutkan kemarin siang. Sebagai bukti tambahan, ada goresan kecil di bagian ujung barang tersebut.',NULL,'menunggu',NULL,'2026-12-07 13:41:35','2026-12-07 13:41:35'),(10,7,'6b12b94bd702fda30c094c22','Ini benar-benar barang saya yang hilang. Terdapat tanda khusus berupa inisial nama saya di bagian bawahnya. Saya sangat berharap barang ini bisa dikembalikan.',NULL,'menunggu',NULL,'2026-12-07 13:41:35','2026-12-07 13:41:35'),(11,11,'6b12b94bd702fda30c094c23','Selamat pagi/siang, barang yang ditemukan ini memiliki ciri-ciri yang cocok dengan milik saya. Di dalamnya terdapat tanda pengenal khusus yang bisa saya sebutkan detail spesifiknya saat verifikasi langsung.',NULL,'menunggu',NULL,'2026-12-07 13:41:35','2026-12-07 13:41:35'),(12,9,'6b12b94bd702fda30c094c24','Selamat pagi/siang, barang yang ditemukan ini memiliki ciri-ciri yang cocok dengan milik saya. Di dalamnya terdapat tanda pengenal khusus yang bisa saya sebutkan detail spesifiknya saat verifikasi langsung.',NULL,'menunggu',NULL,'2026-12-07 13:41:35','2026-12-07 13:41:35');
+INSERT INTO `claims` VALUES (1,14,'6b12d4d9d84b7cc39f007ad2','Kunci saya sama seperti yang di temukan dan cocok','claims/Ba1aBpkhRhkoEHHmiwEcGow0rlKUvkwhu3f7Su5w.jpg','diterima',NULL,'2026-12-05 15:18:40','2026-12-12 12:24:16');
 /*!40000 ALTER TABLE `claims` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -135,11 +136,11 @@ DROP TABLE IF EXISTS `failed_jobs`;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `failed_jobs` (
   `id` bigint unsigned NOT NULL AUTO_INCREMENT,
-  `uuid` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `connection` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `queue` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `payload` longtext COLLATE utf8mb4_unicode_ci NOT NULL,
-  `exception` longtext COLLATE utf8mb4_unicode_ci NOT NULL,
+  `uuid` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `connection` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `queue` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `payload` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `exception` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
   `failed_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`),
   UNIQUE KEY `failed_jobs_uuid_unique` (`uuid`),
@@ -166,16 +167,16 @@ DROP TABLE IF EXISTS `found_items`;
 CREATE TABLE `found_items` (
   `id` bigint unsigned NOT NULL AUTO_INCREMENT,
   `user_id` bigint unsigned DEFAULT NULL,
-  `item_name` varchar(120) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `category` varchar(50) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `item_name` varchar(120) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `category` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
   `category_id` bigint unsigned DEFAULT NULL,
   `incident_date` date NOT NULL,
-  `location` varchar(180) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `description` text COLLATE utf8mb4_unicode_ci NOT NULL,
-  `photo_path` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
-  `reporter_name` varchar(120) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `phone` varchar(30) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `status` varchar(40) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'ditemukan',
+  `location` varchar(180) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `description` text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `photo_path` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `reporter_name` varchar(120) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `phone` varchar(30) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `status` varchar(40) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'ditemukan',
   `diklaim_at` timestamp NULL DEFAULT NULL,
   `dikembalikan_at` timestamp NULL DEFAULT NULL,
   `selesai_at` timestamp NULL DEFAULT NULL,
@@ -211,13 +212,13 @@ DROP TABLE IF EXISTS `job_batches`;
 /*!40101 SET @saved_cs_client     = @@character_set_client */;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `job_batches` (
-  `id` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `name` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `id` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `name` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
   `total_jobs` int NOT NULL,
   `pending_jobs` int NOT NULL,
   `failed_jobs` int NOT NULL,
-  `failed_job_ids` longtext COLLATE utf8mb4_unicode_ci NOT NULL,
-  `options` mediumtext COLLATE utf8mb4_unicode_ci,
+  `failed_job_ids` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `options` mediumtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci,
   `cancelled_at` int DEFAULT NULL,
   `created_at` int NOT NULL,
   `finished_at` int DEFAULT NULL,
@@ -243,8 +244,8 @@ DROP TABLE IF EXISTS `jobs`;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `jobs` (
   `id` bigint unsigned NOT NULL AUTO_INCREMENT,
-  `queue` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `payload` longtext COLLATE utf8mb4_unicode_ci NOT NULL,
+  `queue` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `payload` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
   `attempts` smallint unsigned NOT NULL,
   `reserved_at` int unsigned DEFAULT NULL,
   `available_at` int unsigned NOT NULL,
@@ -273,16 +274,16 @@ DROP TABLE IF EXISTS `lost_items`;
 CREATE TABLE `lost_items` (
   `id` bigint unsigned NOT NULL AUTO_INCREMENT,
   `user_id` bigint unsigned DEFAULT NULL,
-  `item_name` varchar(120) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `category` varchar(50) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `item_name` varchar(120) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `category` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
   `category_id` bigint unsigned DEFAULT NULL,
   `incident_date` date NOT NULL,
-  `location` varchar(180) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `description` text COLLATE utf8mb4_unicode_ci NOT NULL,
-  `photo_path` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
-  `reporter_name` varchar(120) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `phone` varchar(30) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `status` varchar(40) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'hilang',
+  `location` varchar(180) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `description` text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `photo_path` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `reporter_name` varchar(120) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `phone` varchar(30) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `status` varchar(40) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'hilang',
   `dicari_at` timestamp NULL DEFAULT NULL,
   `ditemukan_at` timestamp NULL DEFAULT NULL,
   `selesai_at` timestamp NULL DEFAULT NULL,
@@ -316,7 +317,7 @@ DROP TABLE IF EXISTS `migrations`;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `migrations` (
   `id` int unsigned NOT NULL AUTO_INCREMENT,
-  `migration` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `migration` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
   `batch` int NOT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=17 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
@@ -340,8 +341,8 @@ DROP TABLE IF EXISTS `password_reset_tokens`;
 /*!40101 SET @saved_cs_client     = @@character_set_client */;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `password_reset_tokens` (
-  `email` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `token` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `email` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `token` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
   `created_at` timestamp NULL DEFAULT NULL,
   PRIMARY KEY (`email`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
@@ -353,7 +354,38 @@ CREATE TABLE `password_reset_tokens` (
 
 LOCK TABLES `password_reset_tokens` WRITE;
 /*!40000 ALTER TABLE `password_reset_tokens` DISABLE KEYS */;
+INSERT INTO `password_reset_tokens` VALUES ('ayupuspa@student.unud.ac.id','$2y$12$1Z0P9cHRqCionB5AfJ67Vu8C6f/Qv96q5GrZLCw4P2q2eqRWq0BzW','2026-12-16 05:46:45');
 /*!40000 ALTER TABLE `password_reset_tokens` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
+-- Table structure for table `sessions`
+--
+
+DROP TABLE IF EXISTS `sessions`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `sessions` (
+  `id` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `user_id` bigint unsigned DEFAULT NULL,
+  `ip_address` varchar(45) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `user_agent` text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci,
+  `payload` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `last_activity` int NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `sessions_user_id_index` (`user_id`),
+  KEY `sessions_last_activity_index` (`last_activity`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `sessions`
+--
+
+LOCK TABLES `sessions` WRITE;
+/*!40000 ALTER TABLE `sessions` DISABLE KEYS */;
+INSERT INTO `sessions` VALUES ('sWCD2F0DyyvYWPflrmqW9zN0kcKeiojtHFHXxaec',1,'127.0.0.1','Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36','eyJfdG9rZW4iOiJ0MDVQVWx3Ykc4dHRvRnllekkwT0xab2pGOHJXZXR2UURacEdUYXdsIiwiX2ZsYXNoIjp7Im9sZCI6W10sIm5ldyI6W119LCJfcHJldmlvdXMiOnsidXJsIjoiaHR0cDpcL1wvMTI3LjAuMC4xOjgwMDEiLCJyb3V0ZSI6ImhvbWUifSwibG9naW5fd2ViXzU5YmEzNmFkZGMyYjJmOTQwMTU4MGYwMTRjN2Y1OGVhNGUzMDk4OWQiOjF9',1796445550);
+/*!40000 ALTER TABLE `sessions` ENABLE KEYS */;
 UNLOCK TABLES;
 
 --
@@ -365,24 +397,24 @@ DROP TABLE IF EXISTS `users`;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `users` (
   `id` bigint unsigned NOT NULL AUTO_INCREMENT,
-  `name` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `avatar_path` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
-  `email` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `phone` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
-  `role` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'user',
-  `nim` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
-  `tahun_angkatan` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
-  `program_studi` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
-  `fakultas` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
-  `bio` text COLLATE utf8mb4_unicode_ci,
+  `name` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `avatar_path` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `email` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `phone` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `role` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'user',
+  `nim` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `tahun_angkatan` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `program_studi` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `fakultas` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `bio` text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci,
   `email_verified_at` timestamp NULL DEFAULT NULL,
-  `password` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `remember_token` varchar(100) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `password` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+  `remember_token` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL,
   `created_at` timestamp NULL DEFAULT NULL,
   `updated_at` timestamp NULL DEFAULT NULL,
   PRIMARY KEY (`id`),
   UNIQUE KEY `users_email_unique` (`email`)
-) ENGINE=InnoDB AUTO_INCREMENT=20 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=26 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -391,7 +423,7 @@ CREATE TABLE `users` (
 
 LOCK TABLES `users` WRITE;
 /*!40000 ALTER TABLE `users` DISABLE KEYS */;
-INSERT INTO `users` VALUES (1,'Admin User',NULL,'gunggek@gmail.com','081234567890','admin','2301010001','2023','Teknik Informatika','Teknik',NULL,'2026-12-04 10:04:41','$2y$12$5wK.DsYP97UScLb9ggBCyehR/vq/wcZod3gRTs5aU2h6prAuOnlOi','ZJr8Fh88Cl2bw6ymXbktiMPUzU7ekMM13n7EKXsd0P0omhItwcUchrYxGGYm','2026-12-04 10:04:42','2026-12-04 11:54:12'),(2,'Test User','imagesdemo/profilemale2.png','user@example.net','081234567890','user','2301010001','2024','Teknik Informatika','Teknik','Mahasiswa Biologi angkatan 2020 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','FpgulORqYC','2026-12-04 10:04:42','2026-12-04 10:04:42'),(3,'Susanna Moen','imagesdemo/profilemale1.png','metz.annamarie@example.com','081624232516','user','2022352128','2022','Kimia','MIPA','Mahasiswa Kimia angkatan 2022 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','lCcMnB9PaM','2026-12-04 10:04:42','2026-12-04 10:04:42'),(4,'Mrs. Cordia Dickinson','imagesdemo/profilefemale1.png','eschmeler@example.net','082590768280','user','2020780994','2020','Manajemen','Ekonomi dan Bisnis','Mahasiswa Manajemen angkatan 2020 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','cIZ7D21wip','2026-12-04 10:04:42','2026-12-04 10:04:42'),(5,'Colleen Rowe',NULL,'wolf.luciano@example.com','084086268041','user','2022330146','2022','Fisika','MIPA','Mahasiswa Fisika angkatan 2022 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','OSu9YFPYRX','2026-12-04 10:04:42','2026-12-04 10:04:42'),(6,'Chanelle Hansen',NULL,'mstehr@example.net','089218633403','user','2022559095','2022','Kedokteran Umum','Kedokteran','Mahasiswa Kedokteran Umum angkatan 2022 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','8t5rxhzWn6','2026-12-04 10:04:42','2026-12-04 10:04:42'),(7,'Layne Lindgren',NULL,'hherzog@example.com','088959042898','user','2021695436','2021','Fisika','MIPA',NULL,'2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','yddksfQIrh','2026-12-04 10:04:42','2026-12-04 10:04:42'),(8,'Ofelia Hartmann','imagesdemo/profilefemale1.png','vlesch@example.com','088440177272','user','2021591765','2021','Teknik Informatika','Teknik','Mahasiswa Teknik Informatika angkatan 2021 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','VSBeHYsqYw','2026-12-04 10:04:42','2026-12-04 10:04:42'),(9,'Dr. Keenan McGlynn',NULL,'georgiana.reinger@example.org','088048849981','user','2021680557','2021','Fisika','MIPA',NULL,'2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','EuwEUfo8ZJ','2026-12-04 10:04:42','2026-12-04 10:04:42'),(10,'Jillian Kshlerin',NULL,'sheridan.rowe@example.org','081946714238','user','2020234842','2020','Ilmu Hukum','Hukum','Mahasiswa Ilmu Hukum angkatan 2020 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','pJ2UrXfwvF','2026-12-04 10:04:42','2026-12-04 10:04:42'),(11,'Verona Hansen','imagesdemo/profilefemale2.png','bart.deckow@example.net','086563862042','user','2023506550','2023','Arsitektur','Teknik','Mahasiswa Arsitektur angkatan 2023 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','xk3WubeeII','2026-12-04 10:04:42','2026-12-04 10:04:42'),(12,'Mr. Madyson Marquardt DDS','imagesdemo/profilemale2.png','pollich.maggie@example.com','084585572264','user','2021299150','2021','Kimia','MIPA','Mahasiswa Kimia angkatan 2021 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','rjzbl9Ar31','2026-12-04 10:04:42','2026-12-04 10:04:42'),(14,'gunggek',NULL,'2408561126@student.unud.ac.id',NULL,'user',NULL,NULL,NULL,NULL,NULL,NULL,'$2y$12$l3o8Ld.2n7R0vB1jajBnk.l8KhN812/JYo/ZdUHYdarkWVxwtkFIq',NULL,'2026-12-04 10:07:05','2026-12-04 10:07:05'),(16,'Admin User','imagesdemo/profilefemale2.png','admin@example.net','081234567890','admin','2301010001','2023','Teknik Informatika','Teknik',NULL,'2026-12-04 12:28:13','$2y$12$pkV7nil9jcXg8qMMEfQg7.TIDey13fUM/2AdbzPki95IPsETawefy','ktINTjtL4b','2026-12-04 12:28:13','2026-12-04 12:28:13'),(18,'Ayu Puspa',NULL,'2508561126@gmail.com',NULL,'user',NULL,NULL,NULL,NULL,NULL,NULL,'$2y$12$XXG23Ddf6fadzoZFG6XcKOX/UJVMAplypDUy8/JlFSYJtP7iO5LGS',NULL,'2026-12-05 02:19:01','2026-12-05 02:19:01'),(19,'ayu puspa',NULL,'ayupuspa@student.unud.ac.id',NULL,'user',NULL,NULL,NULL,NULL,NULL,NULL,'$2y$12$HB0eF5Y3vNmFPUy3IugFfeZ.Sl5PlXM97RPWvDvsblGJYBE.Gi0gu',NULL,'2026-12-07 12:00:45','2026-12-07 12:00:45');
+INSERT INTO `users` VALUES (1,'Gunggek',NULL,'gunggek@gmail.com','081234567890','admin','2301010001','2023','Teknik Informatika','Teknik',NULL,'2026-12-04 10:04:41','$2y$12$5wK.DsYP97UScLb9ggBCyehR/vq/wcZod3gRTs5aU2h6prAuOnlOi','yDdMsBMoONlKKUByAHNNsdOGmwWdkq7gJjxRxv9WaILD1UqEnCsfqkGrcL5I','2026-12-04 10:04:42','2026-12-04 11:54:12'),(2,'Test User','imagesdemo/profilemale2.png','user@example.net','081234567890','user','2301010001','2024','Teknik Informatika','Teknik','Mahasiswa Biologi angkatan 2020 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','FpgulORqYC','2026-12-04 10:04:42','2026-12-04 10:04:42'),(3,'Susanna Moen','imagesdemo/profilemale1.png','metz.annamarie@example.com','081624232516','user','2022352128','2022','Kimia','MIPA','Mahasiswa Kimia angkatan 2022 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','lCcMnB9PaM','2026-12-04 10:04:42','2026-12-04 10:04:42'),(4,'Mrs. Cordia Dickinson','imagesdemo/profilefemale1.png','eschmeler@example.net','082590768280','user','2020780994','2020','Manajemen','Ekonomi dan Bisnis','Mahasiswa Manajemen angkatan 2020 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','cIZ7D21wip','2026-12-04 10:04:42','2026-12-04 10:04:42'),(5,'Colleen Rowe',NULL,'wolf.luciano@example.com','084086268041','user','2022330146','2022','Fisika','MIPA','Mahasiswa Fisika angkatan 2022 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','OSu9YFPYRX','2026-12-04 10:04:42','2026-12-04 10:04:42'),(6,'Chanelle Hansen',NULL,'mstehr@example.net','089218633403','user','2022559095','2022','Kedokteran Umum','Kedokteran','Mahasiswa Kedokteran Umum angkatan 2022 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','8t5rxhzWn6','2026-12-04 10:04:42','2026-12-04 10:04:42'),(7,'Layne Lindgren',NULL,'hherzog@example.com','088959042898','user','2021695436','2021','Fisika','MIPA',NULL,'2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','yddksfQIrh','2026-12-04 10:04:42','2026-12-04 10:04:42'),(8,'Ofelia Hartmann','imagesdemo/profilefemale1.png','vlesch@example.com','088440177272','user','2021591765','2021','Teknik Informatika','Teknik','Mahasiswa Teknik Informatika angkatan 2021 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','VSBeHYsqYw','2026-12-04 10:04:42','2026-12-04 10:04:42'),(9,'Dr. Keenan McGlynn',NULL,'georgiana.reinger@example.org','088048849981','user','2021680557','2021','Fisika','MIPA',NULL,'2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','EuwEUfo8ZJ','2026-12-04 10:04:42','2026-12-04 10:04:42'),(10,'Jillian Kshlerin',NULL,'sheridan.rowe@example.org','081946714238','user','2020234842','2020','Ilmu Hukum','Hukum','Mahasiswa Ilmu Hukum angkatan 2020 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','pJ2UrXfwvF','2026-12-04 10:04:42','2026-12-04 10:04:42'),(11,'Verona Hansen','imagesdemo/profilefemale2.png','bart.deckow@example.net','086563862042','user','2023506550','2023','Arsitektur','Teknik','Mahasiswa Arsitektur angkatan 2023 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','xk3WubeeII','2026-12-04 10:04:42','2026-12-04 10:04:42'),(12,'Mr. Madyson Marquardt DDS','imagesdemo/profilemale2.png','pollich.maggie@example.com','084585572264','user','2021299150','2021','Kimia','MIPA','Mahasiswa Kimia angkatan 2021 Universitas Udayana.','2026-12-04 10:04:42','$2y$12$p0hRHbOD8LPb0V/5IDVvQOGt8AJkhb26WPrU9tuTD5iJMHl8IOca6','rjzbl9Ar31','2026-12-04 10:04:42','2026-12-04 10:04:42'),(14,'gunggek',NULL,'2408561126@student.unud.ac.id',NULL,'user',NULL,NULL,NULL,NULL,NULL,NULL,'$2y$12$l3o8Ld.2n7R0vB1jajBnk.l8KhN812/JYo/ZdUHYdarkWVxwtkFIq',NULL,'2026-12-04 10:07:05','2026-12-04 10:07:05'),(16,'Admin User','imagesdemo/profilefemale2.png','admin@example.net','081234567890','admin','2301010001','2023','Teknik Informatika','Teknik',NULL,'2026-12-04 12:28:13','$2y$12$pkV7nil9jcXg8qMMEfQg7.TIDey13fUM/2AdbzPki95IPsETawefy','ktINTjtL4b','2026-12-04 12:28:13','2026-12-04 12:28:13'),(19,'ayu puspa',NULL,'ayupuspa@student.unud.ac.id',NULL,'user',NULL,NULL,NULL,NULL,NULL,NULL,'$2y$12$nF6EwLxtpQYMGzipjBRzn.OLEZhMgiSAAg/yOhIy9rUEJlWxdR8R6',NULL,'2026-12-12 03:08:19','2026-12-12 03:08:19');
 /*!40000 ALTER TABLE `users` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
@@ -404,4 +436,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-07 13:45:30
+-- Dump completed on 2026-12-16 17:34:28
